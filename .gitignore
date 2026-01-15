@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Rider / IntelliJ
+.idea/
+
+# OS
+*.user
+*.suo
+*.log
